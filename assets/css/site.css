@@ -176,14 +176,14 @@ s { color: var(--soft); text-decoration-thickness: 1px; }
 }
 @media (max-width: 760px), (max-width: 1000px) and (orientation: portrait) {
   .hero { height: 118svh; min-height: 0; } .hero::after { background: linear-gradient(to top, var(--page) 14%, rgba(250,249,246,.9) 40%, rgba(250,249,246,0) 53%); }
-  :root { --logo-big-w: calc(100vw - 2 * var(--pad)); } .mood--sc { --pos: 80% 40%; } .mood--ls { --pos: 70% 40%; } .mood--mt { --pos: 92% 40%; }
+  :root { --logo-big-w: calc(100vw - 2 * var(--pad)); } .mood--sc { --pos: 80% 40%; } .mood--ls { --pos: 82% 40%; } .mood--mt { --pos: 84% 40%; }
   .film, .film--l { --fh: 84vw; height: auto; min-height: 0; } .film::after { display: none; } .film--skin { color: inherit; } .film .par { bottom: auto; height: var(--fh); }
   .film__t { position: static; padding: calc(var(--fh) + 28px) var(--pad) 0; gap: 16px; } .film--l .film__t { padding-bottom: 48px; }
   .top { height: auto; background: none; color: inherit; } .top::after { display: none; } .top .par { left: 0; bottom: auto; height: 66vw; --pos: 54% 50% !important; } .top__t { position: static; padding: calc(66vw + 34px) var(--pad) 0; }
   .cols { height: 104svh; min-height: 660px; } .cols__bg { bottom: 34%; } .cols__in { height: 100%; position: relative; } .cols__bg::after { background: linear-gradient(to top, var(--page) 1%, rgba(250,249,246,0) 40%); }
 }
 @media (max-width: 760px) {
-  :root { --nav-h: 60px; } .film, .film--l { --fh: 112vw; } .mood--sc { --pos: 66% 40%; } body { font-size: 16px; } .hero p, .split__txt p, .film p, .cols__d > div, .offers__h p, .top p, .info .lead { font-size: 17px; }
+  :root { --nav-h: 60px; } .film, .film--l { --fh: 112vw; } .mood--sc { --pos: 74% 40%; } body { font-size: 16px; } .hero p, .split__txt p, .film p, .cols__d > div, .offers__h p, .top p, .info .lead { font-size: 17px; }
   .logo { width: 108px; } .track { grid-auto-columns: 74vw; } .grid { grid-template-columns: 1fr; } .shelf__head .arrows { display: none; }
   .split, .offers__h, .offers__g, .quiz { grid-template-columns: 1fr; } .split--rev .split__img { order: 0; } .split__img { min-height: 118vw; } .split__txt { padding: 48px var(--pad) 60px; }
   .notes { grid-template-columns: 1fr; } .note { aspect-ratio: 5/6; } .note img { object-position: 50% 0; }
